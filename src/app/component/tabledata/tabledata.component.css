@@ -1,0 +1,15 @@
+mat-form-field {
+  width: 300px;
+}
+
+mat-card {
+  padding: 10px;
+}
+
+table {
+  width: 100%;
+  max-width: 90%;
+  background-color: unset;
+}
+
+

@@ -1,0 +1,21 @@
+button {
+  margin-left: 2rem;
+  padding: 0 20px;
+}
+
+mat-form-field {
+  width: 300px;
+}
+
+mat-card {
+  padding: 10px;
+}
+
+mat-card {
+  margin-bottom: 20px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}

@@ -1,0 +1,66 @@
+<mat-card>
+  <mat-card-content>
+    <div >
+      <table mat-table [dataSource]="dataSource" >
+
+        <ng-container matColumnDef="position">
+          <th mat-header-cell *matHeaderCellDef> No. </th>
+          <td mat-cell *matCellDef="let element"> {{element.position}} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="creditNumber">
+          <th mat-header-cell *matHeaderCellDef> Número do Crédito </th>
+          <td mat-cell *matCellDef="let element"> {{element.creditNumber}} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="nfseNumber">
+          <th mat-header-cell *matHeaderCellDef> Número do NFSe </th>
+          <td mat-cell *matCellDef="let element"> {{element.nfseNumber}} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="incorporationDate">
+          <th mat-header-cell *matHeaderCellDef> Data de Constitução </th>
+          <td mat-cell *matCellDef="let element"> {{element.incorporationDate}} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="issqnValue">
+          <th mat-header-cell *matHeaderCellDef> Valor do ISSQN </th>
+          <td mat-cell *matCellDef="let element"> {{element.issqnValue}} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="creditType">
+          <th mat-header-cell *matHeaderCellDef> Tipo de Crédito </th>
+          <td mat-cell *matCellDef="let element"> {{element.creditType}} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="simpleNational">
+          <th mat-header-cell *matHeaderCellDef> Simples Nacional </th>
+          <td mat-cell *matCellDef="let element"> {{element.simpleNational}} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="rate">
+          <th mat-header-cell *matHeaderCellDef> Alíquota </th>
+          <td mat-cell *matCellDef="let element"> {{element.rate}} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="invoicedValue">
+          <th mat-header-cell *matHeaderCellDef> Valor Faturado </th>
+          <td mat-cell *matCellDef="let element"> {{element.invoicedValue}} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="deductionValue">
+          <th mat-header-cell *matHeaderCellDef> Valor da Dedução </th>
+          <td mat-cell *matCellDef="let element"> {{element.deductionValue}} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="calculationBase">
+          <th mat-header-cell *matHeaderCellDef> Base de Calculo </th>
+          <td mat-cell *matCellDef="let element"> {{element.calculationBase}} </td>
+        </ng-container>
+
+        <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+        <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+      </table>
+    </div>
+  </mat-card-content>
+</mat-card>

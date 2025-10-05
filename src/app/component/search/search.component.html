@@ -1,0 +1,20 @@
+<mat-card>
+  <mat-card-content>
+    <mat-form-field>
+      <mat-label>Pesquisar</mat-label>
+      <input matInput [(ngModel)]="searchTerm" (keyup.enter)="onSearch()">
+    </mat-form-field>
+    <mat-form-field>
+      <mat-label>Tipo</mat-label>
+      <mat-select [(ngModel)]="typeSearch">
+        @for (option of options; track option) {
+          <mat-option [value]="option.typeSearch">{{option.label}}</mat-option>
+        }
+      </mat-select>
+    </mat-form-field>
+    <button mat-fab extended color="primary" (click)="onSearch()">
+      <mat-icon>search</mat-icon>
+      Search
+    </button>
+  </mat-card-content>
+</mat-card>
